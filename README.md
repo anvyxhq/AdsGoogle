@@ -22,10 +22,10 @@ on `AdManaging` while the SDK stays isolated here.
 .package(url: "https://github.com/anvyxhq/AdsGoogle.git", branch: "main")
 ```
 
-> The latest tagged release predates the current `Anvyx*` module names, so depend on `main` until the next tagged release.
+> The latest tagged release uses the old module names, not the `Anvyx*` names. Use the `main` branch until the next tagged release.
 
-This transitively pulls in `AdsKit` (the `AdsCore` abstraction) and the Google
-Mobile Ads SDK. Add your AdMob **App ID** to `Info.plist` (`GADApplicationIdentifier`).
+When you add this package, SwiftPM also adds `AdsKit` (the `AdsCore` abstraction)
+and the Google Mobile Ads SDK. Add your AdMob **App ID** to `Info.plist` (`GADApplicationIdentifier`).
 
 ## Usage
 
